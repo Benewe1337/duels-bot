@@ -42,9 +42,13 @@ npm run login-test       # prüft beide Logins
 npm start                # eine Runde: Queue -> Selbst-Paarung -> Sieg für WINNER
 ```
 
+Mehrere Siege am Stück mit **einem** Login (wichtig – sonst greift Supabases
+Auth-Rate-Limit): `ROUNDS` setzen, nicht `npm start` wiederholen.
+```bash
+ROUNDS=10 npm start      # 10 Siege, ein Login
+```
 `.env`-Optionen: `WINNER=A|B` (wer gewinnt), `MODE=quick|private`,
-`MAX_PAIR_ATTEMPTS`. Mehrere Siege = `npm start` mehrfach (z. B.
-`for i in $(seq 5); do npm start; done`).
+`ROUNDS` (Siege pro Prozess), `ROUND_DELAY_MS`, `MAX_PAIR_ATTEMPTS`.
 
 ```bash
 npm run discover         # optional: Protokoll erneut rekonstruieren

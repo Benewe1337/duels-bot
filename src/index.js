@@ -16,6 +16,8 @@ import { log, err } from "./log.js";
 
 const MODE = (process.env.MODE ?? "quick").toLowerCase(); // "quick" | "private"
 const MAX_PAIR_ATTEMPTS = Number(process.env.MAX_PAIR_ATTEMPTS ?? 12);
+const ROUNDS = Math.max(1, Number(process.env.ROUNDS ?? 1)); // Siege pro Prozess (1 Login)
+const ROUND_DELAY_MS = Number(process.env.ROUND_DELAY_MS ?? 800);
 const FINISHED = new Set(["finished", "ended", "complete", "completed"]);
 
 /** @typedef {import('./auth.js').Account} Account */
@@ -120,21 +122,26 @@ async function main() {
   const wDeck = await ensureDeck(winner, db);
   const lDeck = await ensureDeck(loser, db);
 
-  const matchId =
-    MODE === "private"
-      ? await pairViaPrivate(winner, loser, wDeck, lDeck)
-      : await pairViaQuickQueue(winner, loser, wDeck, lDeck);
+  // Mehrere Siege mit EINEM Login (vermeidet Supabase-Auth-Rate-Limit).
+  let wins = 0;
+  for (let round = 1; round <= ROUNDS; round++) {
+    const matchId =
+      MODE === "private"
+        ? await pairViaPrivate(winner, loser, wDeck, lDeck)
+        : await pairViaQuickQueue(winner, loser, wDeck, lDeck);
 
-  // Verlierer gibt auf -> Gewinner gewinnt.
-  log("play", `${loser.username} gibt auf…`);
-  const res = await concede(loser, matchId);
-  if (!res.ok) throw new Error(`Aufgabe fehlgeschlagen: HTTP ${res.status} ${JSON.stringify(res.json)}`);
+    log("play", `${loser.username} gibt auf…`);
+    const res = await concede(loser, matchId);
+    if (!res.ok) throw new Error(`Aufgabe fehlgeschlagen: HTTP ${res.status} ${JSON.stringify(res.json)}`);
 
-  const final = await waitFinished(loser, matchId, winner.userId);
-  const ok = final && FINISHED.has(final.status) && final.winner_id === winner.userId;
-  log("result", `Status=${final?.status} winner_id=${final?.winner_id} (erwartet ${winner.userId})`);
-  if (!ok) throw new Error("Match endete nicht wie erwartet.");
-  log("result", `✅ ${winner.username} hat gewonnen. Match ${matchId}`);
+    const final = await waitFinished(loser, matchId, winner.userId);
+    const ok = final && FINISHED.has(final.status) && final.winner_id === winner.userId;
+    if (!ok) throw new Error(`Runde ${round}: Match endete nicht wie erwartet (status=${final?.status}).`);
+    wins++;
+    log("result", `✅ Runde ${round}/${ROUNDS}: ${winner.username} gewinnt (${matchId})`);
+    if (round < ROUNDS) await sleep(ROUND_DELAY_MS);
+  }
+  log("result", `Fertig: ${wins}/${ROUNDS} Siege für ${winner.username}.`);
 }
 
 main().catch((e) => {
