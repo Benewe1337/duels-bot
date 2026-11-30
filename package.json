@@ -1,0 +1,15 @@
+{
+  "name": "duels-bot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Self-play automation bot for duels.praechtigames.de (own game, own accounts)",
+  "scripts": {
+    "discover": "node --env-file-if-exists=.env src/discover.js",
+    "login-test": "node --env-file-if-exists=.env src/auth.js",
+    "start": "node --env-file-if-exists=.env src/index.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.58.0"
+  }
+}

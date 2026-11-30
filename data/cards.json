@@ -1,0 +1,576 @@
+{
+ "rules": {
+  "characterDeckSize": 30,
+  "artifactDeckSize": 6,
+  "maxCopies": 2,
+  "maxCopiesSeq9": 3,
+  "maxPathways": 3,
+  "seq9Min": 6,
+  "seq9Max": 9,
+  "maxLegendary": 1,
+  "maxGrade0Artifacts": 1
+ },
+ "characters": [
+  {
+   "id": "seer",
+   "name": "Seer",
+   "pathway": "Fool",
+   "seq": 9,
+   "rarity": "Common"
+  },
+  {
+   "id": "clown",
+   "name": "Clown",
+   "pathway": "Fool",
+   "seq": 8,
+   "rarity": "Common"
+  },
+  {
+   "id": "magician",
+   "name": "Magician",
+   "pathway": "Fool",
+   "seq": 7,
+   "rarity": "Rare"
+  },
+  {
+   "id": "faceless",
+   "name": "Faceless",
+   "pathway": "Fool",
+   "seq": 6,
+   "rarity": "Rare"
+  },
+  {
+   "id": "marionettist",
+   "name": "Marionettist",
+   "pathway": "Fool",
+   "seq": 5,
+   "rarity": "Epic"
+  },
+  {
+   "id": "klein-moretti",
+   "name": "Klein Moretti",
+   "pathway": "Fool",
+   "seq": 0,
+   "rarity": "Legendary"
+  },
+  {
+   "id": "corpse-collector",
+   "name": "Corpse Collector",
+   "pathway": "Death",
+   "seq": 9,
+   "rarity": "Common"
+  },
+  {
+   "id": "gravedigger",
+   "name": "Gravedigger",
+   "pathway": "Death",
+   "seq": 8,
+   "rarity": "Common"
+  },
+  {
+   "id": "spirit-medium",
+   "name": "Spirit Medium",
+   "pathway": "Death",
+   "seq": 7,
+   "rarity": "Rare"
+  },
+  {
+   "id": "spirit-guide",
+   "name": "Spirit Guide",
+   "pathway": "Death",
+   "seq": 6,
+   "rarity": "Rare"
+  },
+  {
+   "id": "azik-eggers",
+   "name": "Azik Eggers",
+   "pathway": "Death",
+   "seq": 2,
+   "rarity": "Legendary"
+  },
+  {
+   "id": "bard",
+   "name": "Bard",
+   "pathway": "Sun",
+   "seq": 9,
+   "rarity": "Common"
+  },
+  {
+   "id": "light-supplicant",
+   "name": "Light Supplicant",
+   "pathway": "Sun",
+   "seq": 8,
+   "rarity": "Common"
+  },
+  {
+   "id": "solar-high-priest",
+   "name": "Solar High Priest",
+   "pathway": "Sun",
+   "seq": 7,
+   "rarity": "Rare"
+  },
+  {
+   "id": "derrick-berg",
+   "name": "Derrick Berg",
+   "pathway": "Sun",
+   "seq": 4,
+   "rarity": "Legendary"
+  },
+  {
+   "id": "sailor",
+   "name": "Sailor",
+   "pathway": "Tyrant",
+   "seq": 9,
+   "rarity": "Common"
+  },
+  {
+   "id": "folk-of-rage",
+   "name": "Folk of Rage",
+   "pathway": "Tyrant",
+   "seq": 8,
+   "rarity": "Common"
+  },
+  {
+   "id": "seafarer",
+   "name": "Seafarer",
+   "pathway": "Tyrant",
+   "seq": 7,
+   "rarity": "Rare"
+  },
+  {
+   "id": "wind-blessed",
+   "name": "Wind-Blessed",
+   "pathway": "Tyrant",
+   "seq": 6,
+   "rarity": "Rare"
+  },
+  {
+   "id": "alger-wilson",
+   "name": "Alger Wilson",
+   "pathway": "Tyrant",
+   "seq": 4,
+   "rarity": "Legendary"
+  },
+  {
+   "id": "sleepless",
+   "name": "Sleepless",
+   "pathway": "Darkness",
+   "seq": 9,
+   "rarity": "Common"
+  },
+  {
+   "id": "midnight-poet",
+   "name": "Midnight Poet",
+   "pathway": "Darkness",
+   "seq": 8,
+   "rarity": "Common"
+  },
+  {
+   "id": "nightmare",
+   "name": "Nightmare",
+   "pathway": "Darkness",
+   "seq": 7,
+   "rarity": "Rare"
+  },
+  {
+   "id": "spectator",
+   "name": "Spectator",
+   "pathway": "Visionary",
+   "seq": 9,
+   "rarity": "Common"
+  },
+  {
+   "id": "telepathist",
+   "name": "Telepathist",
+   "pathway": "Visionary",
+   "seq": 8,
+   "rarity": "Common"
+  },
+  {
+   "id": "psychiatrist",
+   "name": "Psychiatrist",
+   "pathway": "Visionary",
+   "seq": 7,
+   "rarity": "Rare"
+  },
+  {
+   "id": "audrey-hall",
+   "name": "Audrey Hall",
+   "pathway": "Visionary",
+   "seq": 3,
+   "rarity": "Legendary"
+  },
+  {
+   "id": "adam",
+   "name": "Adam",
+   "pathway": "Visionary",
+   "seq": 0,
+   "rarity": "Legendary"
+  },
+  {
+   "id": "mystery-pryer",
+   "name": "Mystery Pryer",
+   "pathway": "Hermit",
+   "seq": 9,
+   "rarity": "Common"
+  },
+  {
+   "id": "melee-scholar",
+   "name": "Melee Scholar",
+   "pathway": "Hermit",
+   "seq": 8,
+   "rarity": "Common"
+  },
+  {
+   "id": "marauder",
+   "name": "Marauder",
+   "pathway": "Error",
+   "seq": 9,
+   "rarity": "Common"
+  },
+  {
+   "id": "swindler",
+   "name": "Swindler",
+   "pathway": "Error",
+   "seq": 8,
+   "rarity": "Common"
+  },
+  {
+   "id": "cryptologist",
+   "name": "Cryptologist",
+   "pathway": "Error",
+   "seq": 7,
+   "rarity": "Rare"
+  },
+  {
+   "id": "amon",
+   "name": "Amon",
+   "pathway": "Error",
+   "seq": 1,
+   "rarity": "Legendary"
+  },
+  {
+   "id": "gatekeeper",
+   "name": "Gatekeeper",
+   "pathway": "Death",
+   "seq": 5,
+   "rarity": "Epic"
+  },
+  {
+   "id": "notary",
+   "name": "Notary",
+   "pathway": "Sun",
+   "seq": 6,
+   "rarity": "Rare"
+  },
+  {
+   "id": "priest-of-light",
+   "name": "Priest of Light",
+   "pathway": "Sun",
+   "seq": 5,
+   "rarity": "Epic"
+  },
+  {
+   "id": "ocean-songster",
+   "name": "Ocean Songster",
+   "pathway": "Tyrant",
+   "seq": 5,
+   "rarity": "Epic"
+  },
+  {
+   "id": "soul-assurer",
+   "name": "Soul Assurer",
+   "pathway": "Darkness",
+   "seq": 6,
+   "rarity": "Rare"
+  },
+  {
+   "id": "spirit-warlock",
+   "name": "Spirit Warlock",
+   "pathway": "Darkness",
+   "seq": 5,
+   "rarity": "Epic"
+  },
+  {
+   "id": "hypnotist",
+   "name": "Hypnotist",
+   "pathway": "Visionary",
+   "seq": 6,
+   "rarity": "Rare"
+  },
+  {
+   "id": "dreamwalker",
+   "name": "Dreamwalker",
+   "pathway": "Visionary",
+   "seq": 5,
+   "rarity": "Epic"
+  },
+  {
+   "id": "warlock",
+   "name": "Warlock",
+   "pathway": "Hermit",
+   "seq": 7,
+   "rarity": "Rare"
+  },
+  {
+   "id": "scrolls-professor",
+   "name": "Scrolls Professor",
+   "pathway": "Hermit",
+   "seq": 6,
+   "rarity": "Rare"
+  },
+  {
+   "id": "constellations-master",
+   "name": "Constellations Master",
+   "pathway": "Hermit",
+   "seq": 5,
+   "rarity": "Epic"
+  },
+  {
+   "id": "prometheus",
+   "name": "Prometheus",
+   "pathway": "Error",
+   "seq": 6,
+   "rarity": "Rare"
+  },
+  {
+   "id": "dream-stealer",
+   "name": "Dream Stealer",
+   "pathway": "Error",
+   "seq": 5,
+   "rarity": "Epic"
+  },
+  {
+   "id": "apprentice",
+   "name": "Apprentice",
+   "pathway": "Door",
+   "seq": 9,
+   "rarity": "Common"
+  },
+  {
+   "id": "trickmaster",
+   "name": "Trickmaster",
+   "pathway": "Door",
+   "seq": 8,
+   "rarity": "Common"
+  },
+  {
+   "id": "astrologer",
+   "name": "Astrologer",
+   "pathway": "Door",
+   "seq": 7,
+   "rarity": "Rare"
+  },
+  {
+   "id": "scribe",
+   "name": "Scribe",
+   "pathway": "Door",
+   "seq": 6,
+   "rarity": "Rare"
+  },
+  {
+   "id": "traveler",
+   "name": "Traveler",
+   "pathway": "Door",
+   "seq": 5,
+   "rarity": "Epic"
+  },
+  {
+   "id": "fors-wall",
+   "name": "Fors Wall",
+   "pathway": "Door",
+   "seq": 4,
+   "rarity": "Legendary"
+  },
+  {
+   "id": "apothecary",
+   "name": "Apothecary",
+   "pathway": "Moon",
+   "seq": 9,
+   "rarity": "Common"
+  },
+  {
+   "id": "beast-tamer",
+   "name": "Beast Tamer",
+   "pathway": "Moon",
+   "seq": 8,
+   "rarity": "Common"
+  },
+  {
+   "id": "vampire",
+   "name": "Vampire",
+   "pathway": "Moon",
+   "seq": 7,
+   "rarity": "Rare"
+  },
+  {
+   "id": "potions-professor",
+   "name": "Potions Professor",
+   "pathway": "Moon",
+   "seq": 6,
+   "rarity": "Rare"
+  },
+  {
+   "id": "scarlet-scholar",
+   "name": "Scarlet Scholar",
+   "pathway": "Moon",
+   "seq": 5,
+   "rarity": "Epic"
+  },
+  {
+   "id": "emlyn-white",
+   "name": "Emlyn White",
+   "pathway": "Moon",
+   "seq": 4,
+   "rarity": "Legendary"
+  },
+  {
+   "id": "arbiter",
+   "name": "Arbiter",
+   "pathway": "Justiciar",
+   "seq": 9,
+   "rarity": "Common"
+  },
+  {
+   "id": "sheriff",
+   "name": "Sheriff",
+   "pathway": "Justiciar",
+   "seq": 8,
+   "rarity": "Common"
+  },
+  {
+   "id": "interrogator",
+   "name": "Interrogator",
+   "pathway": "Justiciar",
+   "seq": 7,
+   "rarity": "Rare"
+  },
+  {
+   "id": "judge",
+   "name": "Judge",
+   "pathway": "Justiciar",
+   "seq": 6,
+   "rarity": "Rare"
+  },
+  {
+   "id": "disciplinary-paladin",
+   "name": "Disciplinary Paladin",
+   "pathway": "Justiciar",
+   "seq": 5,
+   "rarity": "Epic"
+  },
+  {
+   "id": "xio-derecha",
+   "name": "Xio Derecha",
+   "pathway": "Justiciar",
+   "seq": 4,
+   "rarity": "Legendary"
+  },
+  {
+   "id": "leonard-mitchell",
+   "name": "Leonard Mitchell",
+   "pathway": "Darkness",
+   "seq": 4,
+   "rarity": "Legendary"
+  },
+  {
+   "id": "cattleya",
+   "name": "Cattleya",
+   "pathway": "Hermit",
+   "seq": 3,
+   "rarity": "Legendary"
+  }
+ ],
+ "artifacts": [
+  {
+   "id": "creeping-hunger",
+   "name": "Creeping Hunger",
+   "grade": 0
+  },
+  {
+   "id": "sea-god-scepter",
+   "name": "Sea God Scepter",
+   "grade": 0
+  },
+  {
+   "id": "antigonus-notebook",
+   "name": "Antigonus Family's Notebook",
+   "grade": 0
+  },
+  {
+   "id": "master-key",
+   "name": "Master Key",
+   "grade": 1
+  },
+  {
+   "id": "axe-of-hurricane",
+   "name": "Axe of Hurricane",
+   "grade": 1
+  },
+  {
+   "id": "biological-poison-bottle",
+   "name": "Biological Poison Bottle",
+   "grade": 1
+  },
+  {
+   "id": "dice-of-probability",
+   "name": "Dice of Probability",
+   "grade": 1
+  },
+  {
+   "id": "sun-brooch",
+   "name": "Sun Brooch",
+   "grade": 2
+  },
+  {
+   "id": "spirit-pendulum",
+   "name": "Spirit Pendulum",
+   "grade": 2
+  },
+  {
+   "id": "vial-of-spirit-worms",
+   "name": "Vial of Spirit Worms",
+   "grade": 2
+  },
+  {
+   "id": "holy-night-powder",
+   "name": "Holy Night Powder",
+   "grade": 3
+  },
+  {
+   "id": "goat-horn-charm",
+   "name": "Goat Horn Protective Charm",
+   "grade": 3
+  },
+  {
+   "id": "paper-figurine-substitute",
+   "name": "Paper Figurine Substitute",
+   "grade": 3
+  },
+  {
+   "id": "mirror-arrodes",
+   "name": "Mirror Arrodes",
+   "grade": 1
+  },
+  {
+   "id": "azik-copper-whistle",
+   "name": "Azik's Copper Whistle",
+   "grade": 1
+  },
+  {
+   "id": "holy-water-of-the-sun",
+   "name": "Holy Water of the Sun",
+   "grade": 3
+  },
+  {
+   "id": "sanguine-rose",
+   "name": "Sanguine Rose",
+   "grade": 2
+  },
+  {
+   "id": "amons-monocle",
+   "name": "Amon's Monocle",
+   "grade": 0
+  }
+ ]
+}
